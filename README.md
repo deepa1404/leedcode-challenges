@@ -39,6 +39,7 @@
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/deepa1404/leedcode-challenges/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/deepa1404/leedcode-challenges/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/deepa1404/leedcode-challenges/tree/master/1748-sum-of-unique-elements) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/deepa1404/leedcode-challenges/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/deepa1404/leedcode-challenges/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3467-transform-array-by-parity](https://github.com/deepa1404/leedcode-challenges/tree/master/3467-transform-array-by-parity) |
 | [4107-find-missing-elements](https://github.com/deepa1404/leedcode-challenges/tree/master/4107-find-missing-elements) |
@@ -111,6 +112,7 @@
 | [1019-squares-of-a-sorted-array](https://github.com/deepa1404/leedcode-challenges/tree/master/1019-squares-of-a-sorted-array) |
 | [1458-sort-integers-by-the-number-of-1-bits](https://github.com/deepa1404/leedcode-challenges/tree/master/1458-sort-integers-by-the-number-of-1-bits) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/deepa1404/leedcode-challenges/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/deepa1404/leedcode-challenges/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [3467-transform-array-by-parity](https://github.com/deepa1404/leedcode-challenges/tree/master/3467-transform-array-by-parity) |
 | [4107-find-missing-elements](https://github.com/deepa1404/leedcode-challenges/tree/master/4107-find-missing-elements) |
 ## String
@@ -414,4 +416,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/deepa1404/leedcode-challenges/tree/master/1480-running-sum-of-1d-array) |
+## Quicksort
+|  |
+| ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/deepa1404/leedcode-challenges/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
